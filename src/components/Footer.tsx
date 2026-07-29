@@ -130,16 +130,15 @@ export default function Footer() {
                 className="flex items-start gap-3 text-ivory/60 hover:text-rose-gold text-sm transition-colors duration-300 group"
               >
                 <Phone className="w-4 h-4 mt-0.5 text-rose-gold-light group-hover:text-rose-gold" />
-                <span>+60 16-235 0968</span>
+                <span>+XX XXX-XXX XXXX</span>
               </a>
               <a
-                href="https://maps.google.com/?q=Pudu+Plaza+Ground+Floor+Jalan+Landak+55100+Kuala+Lumpur"
-                target="_blank"
+                href="#"
                 rel="noopener noreferrer"
                 className="flex items-start gap-3 text-ivory/60 hover:text-rose-gold text-sm transition-colors duration-300 group"
               >
                 <MapPin className="w-4 h-4 mt-0.5 text-rose-gold-light group-hover:text-rose-gold shrink-0" />
-                <span>Pudu Plaza, U-D9, Ground Floor,<br />Jalan Landak, 55100 KL</span>
+                <span>123 Example Street,<br />City Name</span>>
               </a>
               <div className="flex items-start gap-3 text-ivory/60 text-sm">
                 <Clock className="w-4 h-4 mt-0.5 text-rose-gold-light shrink-0" />
@@ -168,10 +167,10 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-ivory/40 text-sm">
-              © {new Date().getFullYear()} Hair Attitude Group. All rights reserved.
+             © {new Date().getFullYear()} Salon Name. All rights reserved.
             </p>
             <p className="text-ivory/40 text-sm">
-              Kuala Lumpur, Malaysia · 5.0★ · 2,508 Google Reviews
+              City Name · 5.0★ · 500+ Google Reviews
             </p>
           </div>
         </div>
