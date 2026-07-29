@@ -138,7 +138,7 @@ export default function Footer() {
                 className="flex items-start gap-3 text-ivory/60 hover:text-rose-gold text-sm transition-colors duration-300 group"
               >
                 <MapPin className="w-4 h-4 mt-0.5 text-rose-gold-light group-hover:text-rose-gold shrink-0" />
-                <span>123 Example Street,<br />City Name</span>>
+                <span>123 Example Street,<br />City Name</span>
               </a>
               <div className="flex items-start gap-3 text-ivory/60 text-sm">
                 <Clock className="w-4 h-4 mt-0.5 text-rose-gold-light shrink-0" />
