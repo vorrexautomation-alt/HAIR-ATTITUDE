@@ -91,13 +91,13 @@ export default function Navbar() {
             {/* Booking CTA */}
             <div className="hidden md:flex items-center gap-3">
               <a
-                href="tel:+60162350968"
+                href="tel:+000000000"
                 className={`flex items-center gap-1.5 text-sm font-medium transition-colors duration-300 ${
                   scrolled ? "text-ivory/70 hover:text-rose-gold" : "text-ivory/70 hover:text-rose-gold-light"
                 }`}
               >
                 <Phone className="w-4 h-4" />
-                <span className="hidden lg:inline">+60 16-235 0968</span>
+                <span className="hidden lg:inline">+XX XXX-XXX XXXX</span>
               </a>
               <Link
                 to="/contact"
